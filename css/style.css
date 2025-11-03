@@ -209,6 +209,67 @@ footer p {
     background-color: #8a9a5b; /* Vert olive */
 }
 
+/* --- Styles pour la page Articles --- */
+
+.article {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  grid-template-rows: repeat(2, auto);
+  gap: 15px;
+  max-width: 1500px;
+  margin: 15px auto;
+  padding: 0 2%;
+}
+
+.article h2 {
+  grid-column: 1 / 3;
+  grid-row: 1;
+  text-align: center;
+  font-size: 2em;
+  margin: 0;
+}
+
+.panel {
+  width: 100%;
+  height: auto;
+  max-width: 1000px;
+  box-sizing: border-box;
+  margin: 0 auto 15px auto;
+  display: block;
+}
+
+.article p {
+  grid-column: 1;
+  grid-row: 2;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.article a {
+  font-style: italic;
+  text-decoration: underline;
+  text-shadow: 0px 0px 2px #5d7c63;
+  color: #5d7c63;
+}
+
+.panel,
+.side-panel {
+  background-color: #ffffff;
+  border: #5d7c63 solid 2px;
+  border-radius: 7px;
+  box-shadow: 2px 2px 3px #5d7c63;
+  box-sizing: border-box;
+  min-width: 100px;
+  max-height: max-content;
+}
+
+.side-panel {
+  grid-column: 2;
+  grid-row: 2 / 3;
+  width: 100%;
+  height: 100%;
+}
+
 @media screen and (max-width: 768px) {
   h1 {
     font-size: 30px;
