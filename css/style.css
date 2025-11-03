@@ -225,15 +225,6 @@ footer p {
   margin: 0;
 }
 
-.panel {
-  width: 100%;
-  height: auto;
-  max-width: 1000px;
-  box-sizing: border-box;
-  margin: 0 auto 15px auto;
-  display: block;
-}
-
 .article p {
   grid-column: 1;
   grid-row: 2;
@@ -257,6 +248,15 @@ footer p {
   box-sizing: border-box;
   min-width: 100px;
   max-height: max-content;
+}
+
+.panel {
+  width: 100%;
+  height: auto;
+  max-width: 1000px;
+  box-sizing: border-box;
+  margin: 0 auto 15px auto;
+  display: block;
 }
 
 .side-panel {
