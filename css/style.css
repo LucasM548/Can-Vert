@@ -106,17 +106,6 @@ a {
   padding: 20px 0;
 }
 
-.card {
-  padding: 20px;
-  background-color: #fdfffe;
-  background-image: linear-gradient(135deg, #fdfffe 0%, #f7faf4 100%);
-  text-align: center;
-  max-width: 600px;
-  box-sizing: border-box;
-  position: relative;
-  overflow: visible;
-}
-
 .grid-item,
 .img {
   border-radius: 12px;
@@ -124,7 +113,7 @@ a {
 }
 
 .grid-item:hover {
-  transform: translateY(-5px);
+  transform: translateY(-7px) rotate(-1deg);
   box-shadow: 0 8px 20px rgba(0,0,0,0.12);
   transition: all 0.3s ease;
 }
@@ -298,11 +287,6 @@ footer p {
     margin: 15px auto auto auto;
   }
 
-  .card {
-    width: 100%;
-    margin: 0 auto 1em;
-  }
-
   /* --- Styles pour la page Articles --- */
 
   .article {
@@ -323,21 +307,5 @@ footer p {
 
   .side-panel {
     width: 90%;
-  }
-
-  /* --- Styles pour l'index --- */
-
-  .index .card {
-    display: block;
-  }
-
-  .index .card h2,
-  .index .card p {
-    display: block;
-    text-align: center;
-  }
-
-  .index .img {
-    max-height: 350px;
   }
 }
