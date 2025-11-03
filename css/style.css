@@ -1,0 +1,283 @@
+body {
+  background-color: #f4f1e9; /* Beige clair */
+  color: #4a4a4a; /* Gris foncé */
+  font-family: "lexend", sans-serif;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  position: relative;
+}
+
+body::-webkit-scrollbar {
+  display: none;
+}
+
+.logo {
+  display: inline-block;
+  height: 60px;
+  width: auto;
+  vertical-align: middle;
+  margin: 0 10px;
+}
+
+.logo:hover {
+  transform: rotate(30deg);
+  transition: ease 0.3s;
+}
+
+h1 {
+  text-align: center;
+  font-size: 48px;
+  margin: 20px auto;
+  color: #5d7c63; /* Vert sauge */
+}
+
+h2 {
+  color: #5d7c63; /* Vert sauge */
+  text-align: center;
+  font-size: 2em;
+}
+
+h1:hover,
+li > a:hover {
+  color: #8a9a5b; /* Vert olive */
+  cursor: pointer;
+  transition: ease 0.3s;
+}
+
+header {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 20px;
+  background-color: #fafcf7;
+  border: 2px dashed #7a9a7a;
+  height: 5vh;
+  border-radius: 15px;
+  max-width: 55em;
+  width: 80%;
+  margin: 0 auto;
+  position: relative;
+}
+
+header ul {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+}
+
+header a {
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+header li:hover {
+  border-radius: 7px;
+  transform: translateY(-2px);
+  transition: 0.2s ease-out;
+}
+
+header .active a {
+  color: #5d7c63;
+  font-weight: bold;
+  border-bottom: 2px solid #5d7c63;
+  padding-bottom: 5px;
+}
+
+header a:hover {
+  border-bottom: none;
+}
+
+a {
+  text-decoration: none;
+  color: #4a4a4a;
+}
+
+.container {
+  flex: 1 0 auto;
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 0;
+}
+
+.card {
+  padding: 20px;
+  background-color: #fdfffe;
+  background-image: linear-gradient(135deg, #fdfffe 0%, #f7faf4 100%);
+  text-align: center;
+  max-width: 600px;
+  box-sizing: border-box;
+  position: relative;
+  overflow: visible;
+}
+
+.grid-item,
+.img {
+  border-radius: 12px;
+  border: 3px dashed #a0bea0;
+}
+
+.grid-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+  transition: all 0.3s ease;
+}
+
+.grid-item img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px 8px 0 0;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+h2 {
+  margin: 10px;
+  color: #6a8a6a;
+  text-shadow: 1px 1px 0px rgba(255, 255, 255, 0.8);
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+p {
+  margin: 1em;
+}
+
+footer {
+  padding: 20px 0;
+  background-color: #ffffff;
+  border-top: 2px solid #e0e0e0;
+  width: 100%;
+  text-align: center;
+  margin-top: 2em;
+  color: #5d7c63;
+  font-size: 15px;
+}
+
+footer p {
+  margin: 5px;
+}
+
+/* --- Styles pour la page Créations (Grille) --- */
+.grid-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.grid-item {
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    overflow: hidden;
+    text-align: center;
+}
+
+.grid-item-content {
+    padding: 20px;
+}
+
+.grid-item h3 {
+    margin-top: 0;
+    color: #4a4a4a;
+}
+
+/* --- Styles pour la page Index --- */
+.main-content {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.button {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 12px 25px;
+    background-color: #5d7c63; /* Vert sauge */
+    color: #ffffff;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+}
+
+.button:hover {
+    background-color: #8a9a5b; /* Vert olive */
+}
+
+@media screen and (max-width: 768px) {
+  h1 {
+    font-size: 30px;
+  }
+
+  header {
+    height: auto;
+    padding: 1em 0;
+    width: 90%;
+  }
+
+  ul {
+    flex-direction: column;
+    gap: 1em;
+    font-size: 0.7rem;
+  }
+
+  li {
+    border-bottom: solid #7a9a7a;
+    padding-bottom: 5px;
+  }
+
+  .container {
+    display: block;
+    width: 90%;
+    align-items: center;
+    margin: 15px auto auto auto;
+  }
+
+  .card {
+    width: 100%;
+    margin: 0 auto 1em;
+  }
+
+  /* --- Styles pour la page Articles --- */
+
+  .article {
+    display: block;
+  }
+
+  .article p {
+    margin: 25px auto;
+    width: 93%;
+  }
+
+  .panel,
+  .side-panel {
+    display: block;
+    width: 95%;
+    margin: 0 auto 20px auto;
+  }
+
+  .side-panel {
+    width: 90%;
+  }
+
+  /* --- Styles pour l'index --- */
+
+  .index .card {
+    display: block;
+  }
+
+  .index .card h2,
+  .index .card p {
+    display: block;
+    text-align: center;
+  }
+
+  .index .img {
+    max-height: 350px;
+  }
+}
