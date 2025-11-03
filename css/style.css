@@ -108,26 +108,6 @@ a {
   padding: 20px 0;
 }
 
-.grid-item,
-.img {
-  border-radius: 12px;
-  border: 3px dashed #a0bea0;
-}
-
-.grid-item:hover {
-  transform: translateY(-7px) rotate(-1deg);
-  box-shadow: 0 8px 20px rgba(0,0,0,0.12);
-  transition: all 0.3s ease;
-}
-
-.grid-item img {
-  width: 100%;
-  height: 250px;
-  object-fit: cover;
-  border-radius: 8px 8px 0 0;
-  border-bottom: 2px solid #e0e0e0;
-}
-
 h2 {
   margin: 10px;
   color: #6a8a6a;
@@ -156,48 +136,73 @@ footer p {
 }
 
 /* --- Styles pour la page Créations --- */
+.grid-item,
+.img {
+  border-radius: 12px;
+  border: 3px dashed #a0bea0;
+}
+
+.grid-item:hover {
+  transform: translateY(-7px) rotate(-1deg);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
+  transition: all 0.3s ease;
+}
+
+.grid-item img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 8px 8px 0 0;
+  border-bottom: 2px solid #e0e0e0;
+}
+
 .grid-container {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
-    gap: 25px;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 25px;
 }
 
 .grid-item {
-    background-color: #ffffff;
-    border-radius: 10px;
-    box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-    overflow: hidden;
-    text-align: center;
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  text-align: center;
 }
 
 .grid-item-content {
-    padding: 20px;
+  padding: 20px;
 }
 
 .grid-item h3 {
-    margin-top: 0;
-    color: #4a4a4a;
+  margin-top: 0;
+  color: #4a4a4a;
+}
+
+.grid-item:hover h3 {
+  color: #8a9a5b;
+  transition: ease 0.3s;
 }
 
 /* --- Styles pour la page Index --- */
 .main-content {
-    text-align: center;
-    padding: 40px 0;
+  text-align: center;
+  padding: 40px 0;
 }
 
 .button {
-    display: inline-block;
-    margin-top: 20px;
-    padding: 12px 25px;
-    background-color: #5d7c63;
-    color: #ffffff;
-    border-radius: 5px;
-    font-weight: bold;
-    transition: background-color 0.3s ease;
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 25px;
+  background-color: #5d7c63;
+  color: #ffffff;
+  border-radius: 5px;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
 }
 
 .button:hover {
-    background-color: #8a9a5b;
+  background-color: #8a9a5b;
 }
 
 /* --- Styles pour la page Articles --- */
