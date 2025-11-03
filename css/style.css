@@ -71,23 +71,24 @@ header ul {
   width: 100%;
 }
 
+header li {
+  flex: 1;
+  text-align: center;
+}
+
 header a {
   font-size: 1.2rem;
   font-weight: bold;
 }
 
-header li:hover {
+header a:hover {
   border-bottom: 3px solid #8a9a5b;
   border-radius: 7px;
   transform: translateY(-2px);
   transition: 0.2s ease-out;
 }
 
-header .active a:hover {
-  border-bottom: none;
-}
-
-header .active a {
+.active a {
   color: #8a9a5b;
   font-weight: bold;
   border-bottom: 3px solid #8a9a5b;
@@ -96,6 +97,7 @@ header .active a {
 a {
   text-decoration: none;
   color: #4a4a4a;
+  padding: 1px;
 }
 
 .container {
@@ -274,10 +276,6 @@ footer p {
     flex-direction: column;
     gap: 1em;
     font-size: 0.7rem;
-  }
-
-  li {
-    border-bottom: solid #7a9a7a;
   }
 
   .container {
