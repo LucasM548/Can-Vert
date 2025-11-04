@@ -40,7 +40,7 @@ h2 {
 }
 
 h1:hover,
-li > a:hover {
+li>a:hover {
   color: #8a9a5b;
   cursor: pointer;
   transition: ease 0.3s;
@@ -102,6 +102,9 @@ a {
 
 .container {
   flex: 1 0 auto;
+}
+
+.container p {
   width: 90%;
   max-width: 1200px;
   margin: 0 auto;
@@ -114,6 +117,46 @@ h2 {
   text-shadow: 1px 1px 0px rgba(255, 255, 255, 0.8);
   font-weight: 600;
   letter-spacing: 0.5px;
+}
+
+.section {
+  display: flex;
+  flex-direction: row;
+  background-color: #89a189;
+  color: #d4cfc1;
+  margin: 15px auto;
+  border-radius: 10px;
+  gap: 6%;
+  text-align: center;
+  padding: 20px;
+  box-sizing: border-box;
+  width: 90%;
+  max-width: 1200px;
+}
+
+.section:hover {
+  background-color: #7a9a7a;
+  transform: scale(1.01) rotate(0.2deg) translateY(1px);
+  transition: ease 0.3s;
+}
+
+.section .text {
+  display: flex;
+  flex-direction: column;
+}
+
+.section img {
+  height: auto;
+  width: auto;
+  max-width: 30%;
+  max-height: 400px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.section h3 {
+  font-size: 2.5em;
+  margin: 0.2em 0;
 }
 
 p {
@@ -194,15 +237,15 @@ footer p {
   display: inline-block;
   margin-top: 20px;
   padding: 12px 25px;
-  background-color: #5d7c63;
-  color: #ffffff;
+  background-color: #657e6a;
+  color: #d4cfc1;
   border-radius: 5px;
   font-weight: bold;
   transition: 0.3s ease;
 }
 
 .button:hover {
-  background-color: #8a9a5b;
+  background-color: #677443;
 }
 
 /* --- Styles pour la page Articles --- */
@@ -283,11 +326,19 @@ footer p {
     font-size: 0.7rem;
   }
 
-  .container {
-    display: block;
-    width: 90%;
-    align-items: center;
-    margin: 15px auto auto auto;
+  .section {
+    display: block
+  }
+
+  .section img {
+    width: 70%;
+    max-width: none;
+    height: auto;
+    max-height: none;
+  }
+
+  .section .text {
+    width: none;
   }
 
   /* --- Styles pour la page Articles --- */
