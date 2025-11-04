@@ -283,7 +283,7 @@ footer p {
   transition: ease-in 0.2s;
 }
 
-/* --- Styles pour la page Créations --- */
+/* --- Styles pour la page Produits --- */
 .grid-item {
   background-color: #ffffff;
   border-radius: 10px;
@@ -445,6 +445,10 @@ footer p {
 
 .article img:hover {
   transform: scale(1.05);
+}
+
+.article #special {
+  border: none;
 }
 
 /* --- Styles pour le burger menu --- */
