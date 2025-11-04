@@ -198,7 +198,7 @@ footer p {
   color: #ffffff;
   border-radius: 5px;
   font-weight: bold;
-  transition: background-color 0.3s ease;
+  transition: 0.3s ease;
 }
 
 .button:hover {
