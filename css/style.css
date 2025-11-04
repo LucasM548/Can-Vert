@@ -60,6 +60,7 @@ header {
   width: 80%;
   margin: 0 auto;
   position: relative;
+  z-index: 1000;
 }
 
 header ul {
@@ -358,62 +359,75 @@ footer p {
 /* --- Styles pour la page Articles --- */
 
 .article {
-  display: grid;
-  grid-template-columns: 2fr 1fr;
-  grid-template-rows: repeat(2, auto);
-  gap: 15px;
-  max-width: 1500px;
-  margin: 15px auto;
-  padding: 0 2%;
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 30px;
+  background-color: #ffffff;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(93, 124, 99, 0.15);
+  transition: 0.3s ease;
+  position: relative;
+}
+
+.article:hover {
+  transform: translateY(-5px);
+}
+
+.article .price {
+  width: fit-content;
+  margin: 20px auto;
+  background-color: #5d7c63;
+  color: white;
+  border-radius: 50px;
+  font-size: 1.4em;
+  font-weight: bold;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  transition: 0.3s ease;
 }
 
 .article h2 {
-  grid-column: 1 / 3;
-  grid-row: 1;
+  color: #5d7c63;
+  font-size: 2.2em;
+  margin-bottom: 25px;
   text-align: center;
-  font-size: 2em;
-  margin: 0;
+  border-bottom: 3px solid #8a9a5b;
+  padding-bottom: 15px;
 }
 
 .article p {
-  grid-column: 1;
-  grid-row: 2;
-  margin: 0;
-  box-sizing: border-box;
+  line-height: 1.8;
+  font-size: 1.1em;
+  color: #4a4a4a;
+  margin: 20px 0;
+  text-align: justify;
+  padding: 0 15px;
 }
 
-.article a {
-  font-style: italic;
-  text-decoration: underline;
-  text-shadow: 0px 0px 2px #5d7c63;
-  color: #5d7c63;
+.article .price:hover {
+  transform: scale(1.1);
+  background-color: #8a9a5b;
 }
 
-.panel,
-.side-panel {
-  background-color: #ffffff;
-  border: #5d7c63 solid 2px;
-  border-radius: 7px;
-  box-shadow: 2px 2px 3px #5d7c63;
-  box-sizing: border-box;
-  min-width: 100px;
-  max-height: max-content;
+.article .images-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+  margin: 30px 0;
 }
 
-.panel {
-  width: 100%;
-  height: auto;
-  max-width: 1000px;
-  box-sizing: border-box;
-  margin: 0 auto 15px auto;
-  display: block;
+.article img {
+  width: 300px;
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.3);
+  transition: 0.3s ease;
+  margin: 10px;
 }
 
-.side-panel {
-  grid-column: 2;
-  grid-row: 2 / 3;
-  width: 100%;
-  height: 100%;
+.article img:hover {
+  transform: scale(1.05);
 }
 
 /* --- Styles pour le burger menu --- */
@@ -464,28 +478,6 @@ label#hbutton img {
     width: none;
   }
 
-  /* --- Styles pour la page Articles --- */
-
-  .article {
-    display: block;
-  }
-
-  .article p {
-    margin: 25px auto;
-    width: 93%;
-  }
-
-  .panel,
-  .side-panel {
-    display: block;
-    width: 95%;
-    margin: 0 auto 20px auto;
-  }
-
-  .side-panel {
-    width: 90%;
-  }
-
   /* --- Styles pour la page Synthèse --- */
 
   .data-grid {
@@ -523,15 +515,9 @@ label#hbutton img {
     position: fixed;
     top: 125px;
     width: 33%;
-    left: 0;
+    left: 7px;
     transform: translate(-10000px, 0);
     transition: ease-in-out 0.3s;
-    display: flex;
-  }
-
-  .topnav li {
-    display: flex;
-    width: min-content;
   }
 
   #hbutton {
