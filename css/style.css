@@ -469,7 +469,11 @@ label#hbutton img {
   }
 
   h1 {
-    font-size: 30px;
+    font-size: 40px;
+  }
+
+  .logo {
+    height: 40px;
   }
 
   header {
@@ -513,6 +517,22 @@ label#hbutton img {
     transform: none;
   }
 
+  /* --- Styles pour les Articles --- */
+
+  .grid-container {
+    grid-column: 1fr;
+  }
+
+  #speciale {
+    grid-column: 1fr;
+  }
+
+  .grid-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
   /* --- Styles pour le burger menu --- */
 
   .topnav {
@@ -544,6 +564,11 @@ label#hbutton img {
   #hbutton {
     display: inline-block;
     cursor: pointer;
+  }
+
+  label#hbutton img {
+    height: 40px;
+    width: 40px;
   }
 
   #htoggle:checked~header {
