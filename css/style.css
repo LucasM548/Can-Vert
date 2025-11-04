@@ -284,6 +284,15 @@ footer p {
 }
 
 /* --- Styles pour la page Créations --- */
+.grid-item {
+  background-color: #ffffff;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  text-align: center;
+  margin: 0 5%;
+}
+
 .grid-item,
 .img {
   border-radius: 12px;
@@ -310,15 +319,6 @@ footer p {
   gap: 25px;
 }
 
-.grid-item {
-  background-color: #ffffff;
-  border-radius: 10px;
-  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
-  overflow: hidden;
-  text-align: center;
-  margin: 0 5%;
-}
-
 .grid-item-content {
   padding: 20px;
 }
@@ -331,6 +331,23 @@ footer p {
 .grid-item:hover h3 {
   color: #8a9a5b;
   transition: ease 0.3s;
+}
+
+#special {
+  grid-column: span 2;
+  background-color: #44260ec4;
+  border: 2px dashed #8a9a5b;
+  box-shadow: 5px 4px 15px #44260ec4;
+}
+
+#special:hover {
+  background-color: #677443;
+  box-shadow: 0 8px 20px rgba(103, 116, 67, 1);
+}
+
+#special h3,
+#special p {
+  color: #d4cfc1;
 }
 
 /* --- Styles pour la page Index --- */
