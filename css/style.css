@@ -396,7 +396,7 @@ footer p {
   height: 100%;
 }
 
-@media screen and (max-width: 768px) {
+@media screen and (max-width: 889px) {
   body {
     font-size: 100%;
   }
