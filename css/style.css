@@ -272,8 +272,13 @@ footer p {
   transition: ease-in 0.15s;
 }
 
-.data-point:hover img {
+.data-point img:hover {
   transform: scale(2);
+  transition: ease-in 0.2s;
+}
+
+.data-point:hover {
+  background-color: rgb(212, 233, 206);
   transition: ease-in 0.2s;
 }
 
