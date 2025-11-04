@@ -296,6 +296,7 @@ footer p {
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
   overflow: hidden;
   text-align: center;
+  margin: 0 5%;
 }
 
 .grid-item-content {
@@ -396,6 +397,17 @@ footer p {
   height: 100%;
 }
 
+/* --- Styles pour le burger menu --- */
+
+label#hbutton img {
+  width: 50px;
+  height: 50px;
+}
+
+#hbutton, #htoggle {
+  display: none;
+}
+
 @media screen and (max-width: 889px) {
   body {
     font-size: 100%;
@@ -462,5 +474,49 @@ footer p {
 
   .data-point {
     margin: 1.5em auto;
+  }
+
+  /* --- Styles pour le burger menu --- */
+
+  .topnav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background-color: #f5f7f2;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
+    z-index: 1000;
+    box-sizing: border-box;
+    position: sticky;
+    border-radius: 0 0 10px 10px;
+  }
+
+  header {
+    position: fixed;
+    top: 125px;
+    width: 33%;
+    left: 0;
+    transform: translate(-10000px, 0);
+    transition: ease-in-out 0.3s;
+    display: flex;
+  }
+
+  li {
+    display: flex;
+    width: min-content;
+  }
+
+  #hbutton {
+    display: inline-block;
+    cursor: pointer;
+  }
+
+  #htoggle:checked ~ header {
+    transform: translate(0, 0);
+    transition: ease-in-out 0.3s;
   }
 }
