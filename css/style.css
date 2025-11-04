@@ -269,6 +269,12 @@ footer p {
   margin: 0 auto;
   text-align: center;
   box-sizing: border-box;
+  transition: ease-in 0.15s;
+}
+
+.data-point:hover img {
+  transform: scale(2);
+  transition: ease-in 0.2s;
 }
 
 /* --- Styles pour la page Créations --- */
@@ -412,7 +418,8 @@ label#hbutton img {
   height: 50px;
 }
 
-#hbutton, #htoggle {
+#hbutton,
+#htoggle {
   display: none;
 }
 
@@ -484,6 +491,10 @@ label#hbutton img {
     margin: 1.5em auto;
   }
 
+  .data-point:hover img {
+    transform: none;
+  }
+
   /* --- Styles pour le burger menu --- */
 
   .topnav {
@@ -513,7 +524,7 @@ label#hbutton img {
     display: flex;
   }
 
-  li {
+  .topnav li {
     display: flex;
     width: min-content;
   }
@@ -523,7 +534,7 @@ label#hbutton img {
     cursor: pointer;
   }
 
-  #htoggle:checked ~ header {
+  #htoggle:checked~header {
     transform: translate(0, 0);
     transition: ease-in-out 0.3s;
   }
